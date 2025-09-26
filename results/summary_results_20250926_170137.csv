@@ -1,0 +1,3 @@
+﻿test_case_id,baseline_info_score,state_update_info_score,info_score_improvement,baseline_qa_score,state_update_qa_score,qa_score_improvement
+complex_long_dialogue_1,1.0,1.0,0.0,0.05,0.95,0.8999999999999999
+complex_long_dialogue_2,1.0,0.5,-0.5,0.95,0.9,-0.04999999999999993
